@@ -1,6 +1,8 @@
 # Resume screening and job matching
 
 **NTCC research project - Amity University, Noida**  
+**Notebook implementation by Shekhar Suman**
+
 Term paper by Aayan Basharat and Shekhar Suman
 
 [View the demonstration notebook](matching.ipynb)
